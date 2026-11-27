@@ -6,7 +6,7 @@ const meta = {
   component: Badge,
   title: 'UI/Badge',
   tags: ['autodocs'],
-  args: { variant: 'sticker', children: 'IT’S MATCH!', icon: <Asterisk aria-hidden /> },
+  args: { variant: 'sticker', children: 'IT’S A MATCH!', icon: <Asterisk aria-hidden /> },
   argTypes: {
     variant: { control: 'radio', options: ['sticker', 'seal'] },
     icon: { control: false },
@@ -19,8 +19,7 @@ export const EveryTime: Story = {
   args: {
     children: (
       <span>
-        Каждый раз —<br />
-        MATCH!
+        Каждый раз —<br />A MATCH!
       </span>
     ),
     className: 'sticker--reverse',

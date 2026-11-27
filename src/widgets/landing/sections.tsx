@@ -66,8 +66,7 @@ export function Reasons() {
           <div className="reasons-art">
             <Badge variant="sticker" className="sticker--reverse" icon={<Asterisk aria-hidden />}>
               <span>
-                Каждый раз —<br />
-                MATCH!
+                Каждый раз —<br />A MATCH!
               </span>
             </Badge>
             <Image

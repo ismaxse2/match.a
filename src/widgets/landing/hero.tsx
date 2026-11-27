@@ -63,7 +63,7 @@ export function Hero() {
           alt="Клубника на краю розовой чаши с матчей"
         />
         <Badge variant="sticker" className="hero-sticker" icon={<Asterisk aria-hidden />}>
-          IT’S MATCH!
+          IT’S A MATCH!
         </Badge>
       </div>
       <div className="hero-note">
@@ -75,7 +75,7 @@ export function Hero() {
           </span>
         </div>
         <p>
-          Экологично, эффективно, надёжно <i>— IT’S MATCH!</i>
+          Экологично, эффективно, надёжно <i>— IT’S A MATCH!</i>
         </p>
       </div>
     </section>
