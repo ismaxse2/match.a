@@ -1,8 +1,6 @@
 import Image from 'next/image';
 import { ArrowUpRight, Asterisk } from 'lucide-react';
 
-import { InquiryForm } from '@/features/inquiry/inquiry-form';
-
 import { Badge } from '@/shared/ui/badge/badge';
 import { Button } from '@/shared/ui/button/button';
 import { Card } from '@/shared/ui/card/card';
@@ -153,20 +151,31 @@ export function Audit() {
 }
 export function Contacts() {
   return (
-    <section className="section shell split" id="contacts">
+    <section className="section shell split contacts" id="contacts">
       <div>
         <h2>Обсудим ваш проект?</h2>
-        <p>Оставьте заявку — мы свяжемся с вами, чтобы понять задачу и предложить решение.</p>
-        <div className="contact-links">
-          <a href="mailto:match.a@gmail.com">
-            match.a@gmail.com <ArrowUpRight />
-          </a>
-          <a href="https://t.me/lomakhova">
-            @lomakhova <ArrowUpRight />
-          </a>
-        </div>
+        <p>Расскажите о вашей идее — вместе найдём возможности для сотрудничества</p>
       </div>
-      <InquiryForm />
+      <ul className="contact-links" role="list">
+        <li>
+          <a href="https://t.me/lomakhova">
+            <span>
+              <span className="contact-label">Telegram</span>
+              <span className="contact-address">@lomakhova</span>
+            </span>
+            <ArrowUpRight aria-hidden />
+          </a>
+        </li>
+        <li>
+          <a href="mailto:match.a@gmail.com">
+            <span>
+              <span className="contact-label">E-mail</span>
+              <span className="contact-address">match.a@gmail.com</span>
+            </span>
+            <ArrowUpRight aria-hidden />
+          </a>
+        </li>
+      </ul>
     </section>
   );
 }
@@ -183,11 +192,7 @@ export function Footer() {
         <div className="footer-menu">
           <Navigation
             aria-label="Навигация в подвале"
-            items={[
-              { label: 'Услуги', href: '#services' },
-              ...navigationItems,
-              { label: 'Правовая информация', href: `${basePath}/legal` },
-            ]}
+            items={[{ label: 'Услуги', href: '#services' }, ...navigationItems]}
           />
           <small>© MATCH.A, 2026. Все права защищены.</small>
         </div>

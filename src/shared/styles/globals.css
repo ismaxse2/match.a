@@ -453,20 +453,47 @@ footer {
 .audit h2 i {
   display: block;
 }
+.contacts {
+  align-items: center;
+  padding-block: clamp(40px, 4.5vw, 76px);
+}
 .contact-links {
-  display: grid;
-  gap: 6px;
-  margin-top: 30px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--rule);
 }
 .contact-links a {
-  gap: 8px;
-  width: fit-content;
-  text-decoration: underline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 4px;
+  border-top: 1px solid var(--rule);
+}
+.contact-links a > span {
+  min-width: 0;
+}
+.contact-links svg {
+  flex: none;
+}
+.contact-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+.contact-address {
+  font-size: clamp(20px, 2.1vw, 32px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
   text-underline-offset: 4px;
 }
-.inquiry {
-  display: grid;
-  gap: 20px;
+.contact-links a:focus-visible .contact-address {
+  text-decoration: underline;
+}
+@media (hover: hover) and (pointer: fine) {
+  .contact-links a:hover .contact-address {
+    text-decoration: underline;
+  }
 }
 .form-field {
   display: block;
@@ -489,13 +516,6 @@ footer {
 .form-field textarea {
   resize: vertical;
 }
-.form-field .inquiry-message {
-  field-sizing: content;
-  min-height: calc(3lh + 22px);
-  max-height: calc(8lh + 22px);
-  resize: none;
-  overflow-y: auto;
-}
 .checkbox {
   display: flex;
   align-items: flex-start;
@@ -511,13 +531,6 @@ footer {
 }
 .checkbox label {
   cursor: pointer;
-}
-.inquiry-policy {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.inquiry [role='status']:empty {
-  display: none;
 }
 footer .shell {
   padding-block: 38px;
@@ -544,11 +557,6 @@ footer .shell {
 footer p {
   max-width: 35ch;
   font-size: 14px;
-}
-@media (max-width: 799px) {
-  .footer-menu a[href$='/legal'] {
-    display: none;
-  }
 }
 .skip {
   position: absolute;
